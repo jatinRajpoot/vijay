@@ -1,0 +1,35 @@
+/* Coolors Exported Palette - https://coolors.co/4c191b-e1f2fe-a67f8e-bbbe64-9fd356 */
+
+- Tailwind
+
+{ 'chocolate_cosmos': { DEFAULT: '#4c191b', 100: '#0f0505', 200: '#1f0a0b', 300: '#2e0f10', 400: '#3d1416', 500: '#4c191b', 600: '#8a2e31', 700: '#c2474b', 800: '#d68587', 900: '#ebc2c3' }, 'alice_blue': { DEFAULT: '#e1f2fe', 100: '#03375d', 200: '#066fba', 300: '#27a1f8', 400: '#84cafb', 500: '#e1f2fe', 600: '#e7f5fe', 700: '#edf7fe', 800: '#f3faff', 900: '#f9fcff' }, 'mountbatten_pink': { DEFAULT: '#a67f8e', 100: '#22181c', 200: '#453038', 300: '#674854', 400: '#895f6f', 500: '#a67f8e', 600: '#b797a4', 700: '#c9b1ba', 800: '#dbcbd1', 900: '#ede5e8' }, 'citron': { DEFAULT: '#bbbe64', 100: '#282911', 200: '#505222', 300: '#797b33', 400: '#a1a445', 500: '#bbbe64', 600: '#c9cb83', 700: '#d6d8a2', 800: '#e4e5c1', 900: '#f1f2e0' }, 'yellow_green': { DEFAULT: '#9fd356', 100: '#202f0c', 200: '#415e18', 300: '#618d24', 400: '#82bc31', 500: '#9fd356', 600: '#b2dc77', 700: '#c5e599', 800: '#d8edbb', 900: '#ecf6dd' } }
+
+- CSV
+
+4c191b,e1f2fe,a67f8e,bbbe64,9fd356
+
+- With #
+
+#4c191b, #e1f2fe, #a67f8e, #bbbe64, #9fd356
+
+- Array
+
+["4c191b","e1f2fe","a67f8e","bbbe64","9fd356"]
+
+- Object
+
+{"Chocolate cosmos":"4c191b","Alice Blue":"e1f2fe","Mountbatten pink":"a67f8e","Citron":"bbbe64","Yellow Green":"9fd356"}
+
+- Extended Array
+
+[{"name":"Chocolate cosmos","hex":"4c191b","rgb":[76,25,27],"cmyk":[0,67,64,70],"hsb":[358,67,30],"hsl":[358,50,20],"lab":[17,24,11]},{"name":"Alice Blue","hex":"e1f2fe","rgb":[225,242,254],"cmyk":[11,5,0,0],"hsb":[205,11,100],"hsl":[205,94,94],"lab":[95,-3,-8]},{"name":"Mountbatten pink","hex":"a67f8e","rgb":[166,127,142],"cmyk":[0,23,14,35],"hsb":[337,23,65],"hsl":[337,18,57],"lab":[57,17,-2]},{"name":"Citron","hex":"bbbe64","rgb":[187,190,100],"cmyk":[2,0,47,25],"hsb":[62,47,75],"hsl":[62,41,57],"lab":[75,-14,45]},{"name":"Yellow Green","hex":"9fd356","rgb":[159,211,86],"cmyk":[25,0,59,17],"hsb":[85,59,83],"hsl":[85,59,58],"lab":[79,-36,55]}]
+
+- XML
+
+<palette>
+  <color name="Chocolate cosmos" hex="4c191b" r="76" g="25" b="27" />
+  <color name="Alice Blue" hex="e1f2fe" r="225" g="242" b="254" />
+  <color name="Mountbatten pink" hex="a67f8e" r="166" g="127" b="142" />
+  <color name="Citron" hex="bbbe64" r="187" g="190" b="100" />
+  <color name="Yellow Green" hex="9fd356" r="159" g="211" b="86" />
+</palette>

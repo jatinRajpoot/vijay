@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyTracker</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div class="loading-overlay active">
+        <div class="spinner"></div>
+    </div>
+
+    <section class="main-card fade-in" role="main">
+        <div class="reveal is-visible" style="display: flex; flex-direction: column; gap: 26px;">
+            <span class="pill">Your personal learning radar</span>
+            <h1 class="section-title" style="font-size: 2.8rem; line-height: 1.2;">Study smarter, track deeper, celebrate every win.</h1>
+            <p class="lead">StudyTracker wraps all of your sessions into a single, beautiful dashboard. Log topics in seconds, follow your momentum, and stay inspired with a calm, thoughtful interface.</p>
+            <div class="quick-actions" style="gap: 18px; align-items: center;">
+                <a class="btn" href="login.php">Launch StudyTracker</a>
+                <button class="btn btn-secondary" type="button" onclick="document.getElementById('features').scrollIntoView({ behavior: 'smooth' }); event.target.blur();">Explore features</button>
+            </div>
+        </div>
+
+        <div class="grid grid-two" id="features" style="margin-top: 34px;">
+            <div class="form-card reveal">
+                <h2 class="section-title" style="font-size: 1.4rem;">Built for focus</h2>
+                <ul style="list-style: none; display: grid; gap: 12px; color: var(--text-secondary);">
+                    <li style="display: flex; gap: 8px;"><span style="color: var(--color-yellowgreen); font-weight: 600;">✓</span> <span>Smooth onboarding with smart validation and instant feedback.</span></li>
+                    <li style="display: flex; gap: 8px;"><span style="color: var(--color-yellowgreen); font-weight: 600;">✓</span> <span>Vivid progress visuals and session highlights that keep motivation high.</span></li>
+                    <li style="display: flex; gap: 8px;"><span style="color: var(--color-yellowgreen); font-weight: 600;">✓</span> <span>Powerful filters and search to find any session in one tap.</span></li>
+                    <li style="display: flex; gap: 8px;"><span style="color: var(--color-yellowgreen); font-weight: 600;">✓</span> <span>Crafted micro-interactions for clarity without distractions.</span></li>
+                </ul>
+            </div>
+            <div class="form-card reveal" style="display: flex; flex-direction: column; gap: 18px;">
+                <h2 class="section-title" style="font-size: 1.4rem;">Experience the difference</h2>
+                <div class="mini-metric">
+                    <div>
+                        <strong>1-Click logging</strong>
+                        <p class="muted" style="margin-top: 4px;">Custom form shortcuts keep you in the flow.</p>
+                    </div>
+                    <span class="badge badge-completed">Fast</span>
+                </div>
+                <div class="mini-metric">
+                    <div>
+                        <strong>Motivation cues</strong>
+                        <p class="muted" style="margin-top: 4px;">Positive reinforcements after every session.</p>
+                    </div>
+                    <span class="badge badge-pending">Fresh</span>
+                </div>
+                <div class="mini-metric">
+                    <div>
+                        <strong>Adaptive layout</strong>
+                        <p class="muted" style="margin-top: 4px;">Designed to shine on any screen size.</p>
+                    </div>
+                    <span class="badge badge-completed">Responsive</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider" style="margin-top: 42px; margin-bottom: 28px;">Or start now</div>
+
+        <div class="form-card reveal" style="text-align: center; display: flex; flex-direction: column; gap: 18px; align-items: center;">
+            <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 0;">Ready to elevate your study game?</h2>
+            <p style="color: var(--text-secondary); max-width: 480px;">Join thousands of learners who track their progress, celebrate their wins, and stay motivated with StudyTracker.</p>
+            <a class="btn" href="login.php" style="margin-top: 8px;">Create Your Account</a>
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
